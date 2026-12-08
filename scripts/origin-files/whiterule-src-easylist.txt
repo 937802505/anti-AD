@@ -270,6 +270,7 @@
 @@||kantie.org^$generichide
 @@||kejilion.pro^$generichide
 @@||laosu.cf^$generichide
+@@||laosu.tech^$generichide
 @@||league-funny.com^$script,~third-party
 @@||lemon.baidu.com^
 @@||linetv.tw^$generichide
@@ -295,7 +296,6 @@
 @@||mi.cn^
 @@||milfzr.com^$generichide
 @@||minigame.qq.com^
-@@||mmgd.xyz^$generichide
 @@||mnighthk.net^$elemhide
 @@||mobinovels.com^$generichide
 @@||moegirl.org.cn^$generichide
@@ -440,7 +440,6 @@
 @@||wikiquote.org^$generichide
 @@||wikiversity.org^$generichide
 @@||wiktionary.org^$generichide
-@@||winwk.com^$generichide
 @@||wuyong.fun^$generichide
 @@||www.gsxt.gov.cn^
 @@||www.youtube.com^$generichide
