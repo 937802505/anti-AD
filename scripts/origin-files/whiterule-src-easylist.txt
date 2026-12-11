@@ -30,7 +30,6 @@
 @@||adjs.8591.com.tw^$script
 @@||adnet.qq.com^$~third-party
 @@||adoi.cn^$generichide
-@@||ads.alafish.cn^$~third-party
 @@||ads.atmosphere.copernicus.eu^$popup
 @@||ads.cs.washington.edu^$popup
 @@||ads.doordash.com^$popup
@@ -414,6 +413,7 @@
 @@||tvb.com^$generichide
 @@||tvbanywherena.com^$generichide
 @@||twitch.tv^$generichide
+@@||udp2p.com^$generichide
 @@||ui.ads.microsoft.com^$~third-party
 @@||uiadmin.net^$generichide
 @@||upxin.net^$generichide

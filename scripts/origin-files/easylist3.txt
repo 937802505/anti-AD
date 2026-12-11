@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 202612080603
+! Version: 202612110916
 ! Title: Fanboy's Annoyance List
-! Last modified: 08 Dec 2026 06:03 UTC
+! Last modified: 11 Dec 2026 09:16 UTC
 ! Expires: 4 days (update frequency)
-! Commit: 1a6777e3dba6fdc1ce23eda2037379fc6289a2e8
+! Commit: 7c0f6ad8030d370ae3dc3d801f5aee9057b3bd43
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -30248,6 +30248,7 @@ dashboard.razorpay.com#@##credential_picker_container
 ||cookies-spravne.cz^$third-party
 ||cookies.fo^$third-party
 ||cookies.innershed.co.uk^
+||cookies.lenus.io^
 ||cookiescript.info^$third-party
 ||cookiesmaster.pl^$third-party
 ||cookiespool.com^$third-party
@@ -33864,6 +33865,7 @@ capitalgroup.com###subscription-form
 kbb.com###subscription-overlay
 classpop.com###subscriptionform
 ted.com###talk-marketing-banner
+technobezz.com###tb-newsletter
 theplaylist.net###text-10
 steakschool.com###text-11
 news.stonybrook.edu,otakuusamagazine.com,powerlineblog.com###text-12
@@ -37410,6 +37412,7 @@ phonearena.com,quiverquant.com##.google-news-follow
 barchart.com##.google-news-image-wrapper
 kyivpost.com##.google-news-preffer-button
 bleedingcool.com##.google-news-source
+technobezz.com##.google-news-source-section
 essentiallysports.com##.google-perference_googlePerference__h94ae
 timesofisrael.com##.google-prefer-module
 techspot.com##.google-preferred
@@ -37421,6 +37424,7 @@ cultofmac.com,mlive.com##.google-preferred-source
 decider.com,nypost.com,pagesix.com##.google-preferred-sources
 restofworld.org##.google-preferred-v1
 www.channelnewsasia.com##.google-preferred__button-wrapper
+arynews.tv##.google-share-wrapper
 azfamily.com,bolde.com,walb.com##.google-source-button
 goal.com##.google-trusted-source
 wionews.com##.googleCTAContainer
@@ -37458,6 +37462,7 @@ nova-magazine.net##.header-info-text
 israelnationalnews.com##.header-nav-addons-link
 simpleflying.com##.header-preferred-source
 archaeology.org##.header-share
+arynews.tv##.header-social
 stamen.com##.header-social-media-links
 malaymail.com##.header-social-menu
 jerseyvindicator.org##.header-social-wrap
@@ -37525,6 +37530,7 @@ thedriven.io##.is-whatsapp
 insideevs.com##.isBottomShare
 iphoneincanada.ca,teslanorth.com##.item--share
 flyercity.ca##.item_share_area
+indianweekender.co.nz##.iw-post-social-sharing
 theenergymix.com##.jeg_custom_share_wrapper
 psypost.org##.jeg_share_bottom_container
 orissapost.com##.jeg_share_button
@@ -38232,6 +38238,7 @@ toucharcade.com##.ta_followWidget
 gamingbolt.com##.tag-social-media
 celebs100.com##.tags-share-box
 notthebee.com##.take-shareables
+technobezz.com##.tb-ps-follow
 firstpost.com##.tbl-cell-wp
 thediplomat.com##.td-follow
 areavip.com.br,heritagedaily.com,jewishpress.com,techgenyz.com##.td-post-sharing
@@ -42215,7 +42222,7 @@ easy.co.il,hkbu.edu.hk,petah-tikva.smarticket.co.il##.cookies-consent-banner
 ! ! .cookie-consent-container
 988lifeline.org,cgchannel.com,cv.ee,cv.lv,cvonline.lt,proz.com,rotenberg1929.co.il,underthehammer.com##.cookie-consent-container
 ! ! #cookie-overlay
-designbycreative.co.uk,gateshead.gov.uk,isitpatched.com,lagerkoning.nl,mezzabarba.com,parks.org.il###cookie-overlay
+designbycreative.co.uk,gateshead.gov.uk,isitpatched.com,lagerkoning.nl,mezzabarba.com,motsesim.co.il,parks.org.il###cookie-overlay
 ! ! .wpcb-banner
 houseofmilk.nl,kiralabunu.com,latuciuri.ro,unityassetcollection.com##.wpcb-banner
 ! ! .wpcb-container
@@ -48854,6 +48861,7 @@ asna.ru##.modalCookies_root__356Q-
 shophair.ru##.modal_popup_sessid_box
 nspk.ru##.modals-cookies
 c-o-k.ru##.msg-text
+health-diet.ru##.mzr-cookie-notice
 eldorado.ru##.nK
 nbki.ru##.newcookies
 our-news.ru##.nn-cookie-bar
