@@ -53,7 +53,6 @@
 @@||ads.vk.com^$popup
 @@||ads.vk.ru^$popup
 @@||ads.x.com^$popup
-@@||adsense.woso.cn^$~third-party
 @@||adsmanager.facebook.com^$generichide
 @@||adv.asahi.com^$popup
 @@||adv.gg^$popup
@@ -215,7 +214,6 @@
 @@||g.tbcdn.cn^
 @@||game735.com^$generichide
 @@||games.pch.com^$generichide
-@@||gaus.ee^$generichide
 @@||gboku.com^$generichide
 @@||geekzone.co.nz^$generichide
 @@||gemini.google.com^$generichide
