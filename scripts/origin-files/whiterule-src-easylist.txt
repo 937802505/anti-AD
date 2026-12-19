@@ -88,7 +88,6 @@
 @@||analytics.amplitude.com^$~third-party
 @@||analytics.itunes.apple.com^$~third-party
 @@||ani.gamer.com.tw^$generichide
-@@||annhe.net^$generichide
 @@||anyknew.com^$generichide
 @@||api-analytics.magstimconnect.net^$~third-party
 @@||api.ads.tvb.com^
@@ -185,7 +184,6 @@
 @@||drive.google.com^$generichide
 @@||dropbox.com^$generichide
 @@||duelmeta.com^$generichide
-@@||e9china.net^$generichide
 @@||easylife.tw^$generichide
 @@||ecitic.com^
 @@||edmondpoon.com^$generichide
@@ -230,7 +228,6 @@
 @@||haiwai.com^$generichide
 @@||hanjubaike.com^$script,~third-party
 @@||hanjuwang.com^$script,~third-party
-@@||hanjuwang.net^$script,~third-party
 @@||hh010.com^$generichide
 @@||history.com^$generichide
 @@||hk.on.cc^$generichide
@@ -253,11 +250,9 @@
 @@||jandan.net^$generichide
 @@||jbprogramnotes.com^$generichide
 @@||jetzt.de^$generichide
-@@||jiav000.com^$generichide
 @@||jinritemai.com^$generichide
 @@||jinyongci.com^$generichide
 @@||jjkmn.com^$generichide
-@@||jlthjy.com^$generichide
 @@||joyk.com^$generichide
 @@||jsfiddle.net^$generichide
 @@||jsjiami.com^$generichide
