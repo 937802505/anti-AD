@@ -57,7 +57,6 @@
 @@||adv.asahi.com^$popup
 @@||adv.gg^$popup
 @@||adv.welaika.com^$popup
-@@||advert.kf5.com^
 @@||aetv.com^$generichide
 @@||affyun.com^$generichide
 @@||ahaan.co.uk^$~third-party,xmlhttprequest
@@ -252,7 +251,6 @@
 @@||jetzt.de^$generichide
 @@||jinritemai.com^$generichide
 @@||jinyongci.com^$generichide
-@@||jjkmn.com^$generichide
 @@||joyk.com^$generichide
 @@||jsfiddle.net^$generichide
 @@||jsjiami.com^$generichide
@@ -460,7 +458,6 @@
 @@||xxxxx520.com^$generichide
 @@||yeeach.com^$generichide,badfilter
 @@||yellowbridge.com^$generichide
-@@||yesiget.i234.me^$generichide
 @@||yibada.com^$generichide
 @@||youneed.win^$generichide
 @@||yummy.best^$generichide

@@ -24,7 +24,6 @@
 ||gg*.miguvideo.com^
 ||hn-ping*.hashnode.com^
 ||img.*mk.cn^$domain=avtbf.com
-||impservice*.yodao.com^
 ||impservice*.youdao.com^
 ||ja*.gamersky.com^
 ||log-*.previewnetworks.com^
@@ -36,7 +35,6 @@
 ||qpb*.sohu.com^
 ||res*.pinpai8.cn^
 ||sam*.baby-kingdom.com^
-||same*.stockstar.com^
 ||sell*.etlong.com^
 ||sense-*.tapdb.net^
 ||stat.*.v-56.com^
