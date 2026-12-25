@@ -29,7 +29,6 @@
 @@||adcdn.pingan.com^
 @@||adjs.8591.com.tw^$script
 @@||adnet.qq.com^$~third-party
-@@||adoi.cn^$generichide
 @@||ads.atmosphere.copernicus.eu^$popup
 @@||ads.cs.washington.edu^$popup
 @@||ads.doordash.com^$popup
@@ -225,7 +224,6 @@
 @@||gotunnel.org^
 @@||haichaobiao.com^$generichide
 @@||haiwai.com^$generichide
-@@||hanjubaike.com^$script,~third-party
 @@||hanjuwang.com^$script,~third-party
 @@||hh010.com^$generichide
 @@||history.com^$generichide
@@ -308,7 +306,6 @@
 @@||nfl.com^$generichide
 @@||niotv.com^$generichide
 @@||nodkey.xyz^$genericblock,generichide
-@@||nodkey.xyz^$generichide
 @@||notebooklm.google.com^$generichide
 @@||notion.so^$generichide
 @@||oiihk.com^$generichide
@@ -327,7 +324,6 @@
 @@||passiontimes.hk^$generichide
 @@||payload.cargocollective.com^$image,~third-party
 @@||peacocktv.com^$generichide
-@@||pg-wuming.com^$generichide
 @@||photos.google.com^$generichide
 @@||phs.tanx.com^
 @@||pingjs.qq.com^$~third-party
